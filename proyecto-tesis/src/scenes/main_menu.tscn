@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://c5qg4mvcut4od"]
+
+[ext_resource type="Texture2D" uid="uid://sytrvccwop1d" path="res://src/assets/fondos/testing/concepto v1 menu sin textos.png" id="1_rm437"]
+
+[node name="MainMenu" type="Control" unique_id=595861195]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=662474544]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.078431375, 0.38039216, 0.38039216, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1646674713]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_rm437")
+
+[node name="TitleContainer" type="VBoxContainer" parent="." unique_id=112197876]
+layout_mode = 1
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TitleLabel" type="Label" parent="TitleContainer" unique_id=1778645473]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.3137255, 0.9647059, 0.654902, 1)
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 32
+text = "Simulador
+Interactivo
+Escolar"
+horizontal_alignment = 1
+
+[node name="MenuContainer" type="VBoxContainer" parent="." unique_id=1192284635]
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -20.0
+offset_right = 40.0
+offset_bottom = 20.0
+grow_vertical = 2
+
+[node name="PlayButton" type="Button" parent="MenuContainer" unique_id=2133184340]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Jugar"
+
+[node name="OptionButton" type="Button" parent="MenuContainer" unique_id=302922724]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Opciones"
+
+[node name="ExitButton" type="Button" parent="MenuContainer" unique_id=706053704]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Salir"
