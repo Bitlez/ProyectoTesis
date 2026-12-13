@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://c5qg4mvcut4od"]
 
+[ext_resource type="Script" uid="uid://ygf8tdn6njss" path="res://src/scenes/scripts/main_menu.gd" id="1_mob6k"]
 [ext_resource type="Texture2D" uid="uid://sytrvccwop1d" path="res://src/assets/fondos/testing/concepto v1 menu sin textos.png" id="1_rm437"]
 
 [node name="MainMenu" type="Control" unique_id=595861195]
@@ -9,6 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_mob6k")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=662474544]
 layout_mode = 1
