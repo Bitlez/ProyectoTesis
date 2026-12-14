@@ -36,14 +36,14 @@ offset_bottom = 40.0
 layout_mode = 2
 theme_override_colors/font_color = Color(0.3137255, 0.9647059, 0.654902, 1)
 theme_override_constants/outline_size = 12
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 42
 text = "Simulador
 Interactivo
 Escolar"
 horizontal_alignment = 1
 
 [node name="MenuContainer" type="VBoxContainer" parent="." unique_id=1192284635]
-custom_minimum_size = Vector2(160, 0)
+custom_minimum_size = Vector2(210, 0)
 layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
