@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://c06f3drjf3gd3"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_rxoo7"]
+size = Vector3(10, 3, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_khr4u"]
+size = Vector3(8, 3, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dhv8n"]
+size = Vector3(8, 3, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6cy64"]
+size = Vector3(10, 3, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_btpbr"]
+size = Vector3(10, 8, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_yd4st"]
+size = Vector3(10, 8, 0.2)
+
+[node name="Aula" type="Node3D" unique_id=1027134334]
+
+[node name="Parede_Fondo" type="MeshInstance3D" parent="." unique_id=497481017]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06446314, 1.5088263, -3.9286904)
+mesh = SubResource("BoxMesh_rxoo7")
+
+[node name="Parede_puerta" type="MeshInstance3D" parent="." unique_id=1010141451]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.837609, 1.5, -0.022794247)
+mesh = SubResource("BoxMesh_khr4u")
+
+[node name="Pared_Izquierda" type="MeshInstance3D" parent="." unique_id=1416730191]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.043082, 1.5, -0.009338379)
+mesh = SubResource("BoxMesh_dhv8n")
+
+[node name="Pared_Derecha" type="MeshInstance3D" parent="." unique_id=717562566]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09545958, 1.4853888, 3.8754158)
+mesh = SubResource("BoxMesh_6cy64")
+
+[node name="piso" type="MeshInstance3D" parent="." unique_id=1487155499]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.13543761, 0.0022609197, -0.039375067)
+mesh = SubResource("BoxMesh_btpbr")
+
+[node name="techo" type="MeshInstance3D" parent="." unique_id=1389794492]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.13549864, 2.9119785, -0.022348642)
+mesh = SubResource("BoxMesh_yd4st")
+
+[node name="Luz_techo1" type="OmniLight3D" parent="." unique_id=660415232]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0158377, 1.6542585, 0)
+light_energy = 1.5
+
+[node name="Luz_techo2" type="OmniLight3D" parent="." unique_id=1737906384]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3383667, 1.705576, 0)
+light_energy = 1.5
