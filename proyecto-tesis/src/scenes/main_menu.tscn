@@ -22,6 +22,7 @@ grow_vertical = 2
 color = Color(0.078431375, 0.38039216, 0.38039216, 1)
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1646674713]
+modulate = Color(0.85789955, 0.9360097, 0.9330434, 1)
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
