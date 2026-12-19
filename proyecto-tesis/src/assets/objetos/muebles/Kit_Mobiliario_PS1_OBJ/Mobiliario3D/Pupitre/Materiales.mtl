@@ -1,0 +1,31 @@
+newmtl Madera_Tablero
+Ka 0.18 0.18 0.18
+Kd 0.47 0.42 0.36
+Ks 0.08 0.08 0.08
+Ns 8
+illum 2
+map_Kd ../../Texturas/madera_tablero.png
+
+newmtl Madera_Oscura
+Ka 0.18 0.18 0.18
+Kd 0.33 0.33 0.31
+Ks 0.08 0.08 0.08
+Ns 6
+illum 2
+map_Kd ../../Texturas/madera_oscura.png
+
+newmtl Metal_Azulado
+Ka 0.18 0.18 0.18
+Kd 0.37 0.48 0.48
+Ks 0.08 0.08 0.08
+Ns 22
+illum 2
+map_Kd ../../Texturas/metal_verde_azulado.png
+
+newmtl Goma_Grafito
+Ka 0.18 0.18 0.18
+Kd 0.22 0.24 0.25
+Ks 0.08 0.08 0.08
+Ns 3
+illum 2
+map_Kd ../../Texturas/goma_grafito.png
