@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://c0tqgect65hy7" path="res://src/assets/objetos/muebles/Kit_Mobiliario_PS1_OBJ/Mobiliario3D/Pupitre/Pupitre_Alumno.glb" id="1_khr4u"]
 [ext_resource type="PackedScene" uid="uid://b1v41sjm6qmxd" path="res://src/assets/objetos/muebles/Kit_Mobiliario_PS1_OBJ/Mobiliario3D/Silla/Silla_Alumno.glb" id="2_6cy64"]
 [ext_resource type="PackedScene" uid="uid://l7o2s4qsm2bk" path="res://src/assets/objetos/muebles/Kit_Mobiliario_PS1_OBJ/Mobiliario3D/Banco_Profesor_PS1/Banco_Profesor.glb" id="3_btpbr"]
+[ext_resource type="Texture2D" uid="uid://dkkjdyu8hiag1" path="res://src/assets/sprites/personajes/profe/139875-adolf-hitler.png" id="4_btpbr"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_rxoo7"]
 size = Vector3(9.936401, 3, 0.2)
@@ -175,3 +176,7 @@ transform = Transform3D(0.99648416, 0, 0.0837814, 0, 1, 0, -0.0837814, 0, 0.9964
 
 [node name="Silla_Alumno" parent="." unique_id=695337477 instance=ExtResource("2_6cy64")]
 transform = Transform3D(-0.9967396, 0, -0.0806854, 0, 1, 0, 0.0806854, 0, -0.9967396, 0.2943647, 0, 5.623377)
+
+[node name="profe" type="Sprite3D" parent="." unique_id=872891654]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.30202127, 1.0787418, 5.395755)
+texture = ExtResource("4_btpbr")
