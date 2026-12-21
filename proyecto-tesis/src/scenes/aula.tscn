@@ -1,12 +1,25 @@
 [gd_scene format=3 uid="uid://c06f3drjf3gd3"]
 
+[ext_resource type="Material" uid="uid://cs0lr0idmu7nq" path="res://src/assets/materiales/pared.tres" id="1_1ov23"]
 [ext_resource type="PackedScene" uid="uid://c0tqgect65hy7" path="res://src/assets/objetos/muebles/Kit_Mobiliario_PS1_OBJ/Mobiliario3D/Pupitre/Pupitre_Alumno.glb" id="1_khr4u"]
 [ext_resource type="PackedScene" uid="uid://b1v41sjm6qmxd" path="res://src/assets/objetos/muebles/Kit_Mobiliario_PS1_OBJ/Mobiliario3D/Silla/Silla_Alumno.glb" id="2_6cy64"]
+[ext_resource type="Material" uid="uid://jji4vp532rgn" path="res://src/assets/materiales/piso.tres" id="2_b2bxp"]
+[ext_resource type="Texture2D" uid="uid://wckgbm4uvucb" path="res://src/assets/texturas ( de paredes )/pared/Plaster002_1K-JPG_Color.jpg" id="2_yrfsn"]
 [ext_resource type="PackedScene" uid="uid://l7o2s4qsm2bk" path="res://src/assets/objetos/muebles/Kit_Mobiliario_PS1_OBJ/Mobiliario3D/Banco_Profesor_PS1/Banco_Profesor.glb" id="3_btpbr"]
-[ext_resource type="Texture2D" uid="uid://dkkjdyu8hiag1" path="res://src/assets/sprites/personajes/profe/139875-adolf-hitler.png" id="4_btpbr"]
+[ext_resource type="Texture2D" uid="uid://fn81481tuxjf" path="res://src/assets/texturas ( de paredes )/pared/Plaster002_1K-JPG_NormalDX.jpg" id="3_hh3xf"]
+[ext_resource type="Material" uid="uid://dk5sahwjapigs" path="res://src/assets/materiales/techo.tres" id="3_yrfsn"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_rxoo7"]
 size = Vector3(9.936401, 3, 0.2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ov23"]
+albedo_color = Color(0.8431875, 0.8431823, 0.84318364, 1)
+albedo_texture = ExtResource("2_yrfsn")
+roughness = 0.07
+roughness_texture = ExtResource("2_yrfsn")
+normal_enabled = true
+normal_scale = -1.71
+normal_texture = ExtResource("3_hh3xf")
 
 [sub_resource type="BoxMesh" id="BoxMesh_khr4u"]
 size = Vector3(10.573364, 3, 0.2)
@@ -17,8 +30,8 @@ size = Vector3(10.644043, 3, 0.2)
 [sub_resource type="BoxMesh" id="BoxMesh_6cy64"]
 size = Vector3(10, 3, 0.2)
 
-[sub_resource type="BoxMesh" id="BoxMesh_btpbr"]
-size = Vector3(10, 10.7099, 0.2)
+[sub_resource type="BoxMesh" id="BoxMesh_hjk8r"]
+size = Vector3(9.897095, 10.464294, 0.2)
 
 [sub_resource type="BoxMesh" id="BoxMesh_yd4st"]
 size = Vector3(10, 10.672852, 0.2)
@@ -27,51 +40,35 @@ size = Vector3(10, 10.672852, 0.2)
 
 [node name="Parede_Fondo" type="MeshInstance3D" parent="." unique_id=497481017]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.096262455, 1.5088263, -3.9286904)
+material_override = ExtResource("1_1ov23")
 mesh = SubResource("BoxMesh_rxoo7")
 
 [node name="Parede_puerta" type="MeshInstance3D" parent="." unique_id=1010141451]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.76568, 1.370573, 1.341743)
+visible = false
+material_override = SubResource("StandardMaterial3D_1ov23")
 mesh = SubResource("BoxMesh_khr4u")
 
 [node name="Pared_Izquierda" type="MeshInstance3D" parent="." unique_id=1416730191]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.043082, 1.5, 1.3126831)
+visible = false
+material_override = ExtResource("1_1ov23")
 mesh = SubResource("BoxMesh_dhv8n")
 
 [node name="Pared_Derecha" type="MeshInstance3D" parent="." unique_id=717562566]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09798634, 1.473222, 6.5542364)
+material_override = ExtResource("1_1ov23")
 mesh = SubResource("BoxMesh_6cy64")
 
-[node name="piso" type="MeshInstance3D" parent="." unique_id=1487155499]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.13543761, 0.0022608605, 1.3155749)
-mesh = SubResource("BoxMesh_btpbr")
+[node name="Piso" type="MeshInstance3D" parent="." unique_id=1653960610]
+transform = Transform3D(1, 0, 0, 0, -0.004249409, -0.99999094, 0, 0.99999094, -0.004249409, -0.18254101, -0.047699608, 1.3499665)
+material_override = ExtResource("2_b2bxp")
+mesh = SubResource("BoxMesh_hjk8r")
 
 [node name="techo" type="MeshInstance3D" parent="." unique_id=1389794492]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.16194618, 2.9419174, 1.2816894)
+material_override = ExtResource("3_yrfsn")
 mesh = SubResource("BoxMesh_yd4st")
-
-[node name="Luz_techo1" type="OmniLight3D" parent="." unique_id=660415232]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.95304894, 1.6542585, -0.3349638)
-light_energy = 1.5
-
-[node name="Luz_techo2" type="OmniLight3D" parent="." unique_id=1737906384]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3383667, 1.705576, 3.2178793)
-light_energy = 1.5
-
-[node name="Luz_techo6" type="OmniLight3D" parent="." unique_id=1822887300]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3383667, 1.705576, -0.056545258)
-light_energy = 1.5
-
-[node name="Luz_techo3" type="OmniLight3D" parent="." unique_id=1925927547]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3383667, 1.705576, 3.2178793)
-light_energy = 1.5
-
-[node name="Luz_techo4" type="OmniLight3D" parent="." unique_id=1896478674]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3451836, 1.705576, 3.2178793)
-light_energy = 1.5
-
-[node name="Luz_techo5" type="OmniLight3D" parent="." unique_id=318058188]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3451836, 1.705576, 3.2178793)
-light_energy = 1.5
 
 [node name="muebles" type="Node3D" parent="." unique_id=915332118]
 
@@ -171,12 +168,56 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.684767, 0, 1.1642725)
 [node name="Silla_Alumno" parent="muebles/Pupitre_Alumno16" unique_id=1183085735 instance=ExtResource("2_6cy64")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031969666, 0, -0.608783)
 
-[node name="Banco_Profesor" parent="." unique_id=1213201735 instance=ExtResource("3_btpbr")]
-transform = Transform3D(0.99648416, 0, 0.0837814, 0, 1, 0, -0.0837814, 0, 0.99648416, 0.19246554, 0.09553981, 4.9885235)
+[node name="Banco_Profesor" parent="muebles" unique_id=1213201735 instance=ExtResource("3_btpbr")]
+transform = Transform3D(0.99648416, 0, 0.0837814, 0, 1, 0, -0.0837814, 0, 0.99648416, 0.19246554, 0.09553981, 5.050743)
 
-[node name="Silla_Alumno" parent="." unique_id=695337477 instance=ExtResource("2_6cy64")]
+[node name="Silla_Alumno" parent="muebles" unique_id=695337477 instance=ExtResource("2_6cy64")]
 transform = Transform3D(-0.9967396, 0, -0.0806854, 0, 1, 0, 0.0806854, 0, -0.9967396, 0.2943647, 0, 5.623377)
 
-[node name="profe" type="Sprite3D" parent="." unique_id=872891654]
-transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.30202127, 1.0787418, 5.395755)
-texture = ExtResource("4_btpbr")
+[node name="Pared_con_ventana" type="CSGCombiner3D" parent="." unique_id=1176662410]
+
+[node name="Pared_Base" type="CSGBox3D" parent="Pared_con_ventana" unique_id=465356527]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.7632766, 1.358231, 1.3226775)
+material_override = ExtResource("1_1ov23")
+size = Vector3(10.57, 3, 0.2)
+material = ExtResource("1_1ov23")
+
+[node name="Corte_Ventana" type="CSGBox3D" parent="Pared_con_ventana" unique_id=1026099265]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.767259, 1.6454101, -2.154119)
+operation = 2
+size = Vector3(1.207257, 1.0765625, 0.21044922)
+
+[node name="Corte_Ventana2" type="CSGBox3D" parent="Pared_con_ventana" unique_id=1863036487]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.767259, 1.6454101, 3.7436228)
+operation = 2
+size = Vector3(1.207257, 1.0765625, 0.21044922)
+
+[node name="Corte_Ventana3" type="CSGBox3D" parent="Pared_con_ventana" unique_id=672544006]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.767259, 1.6454101, 0.937737)
+operation = 2
+size = Vector3(1.207257, 1.0765625, 0.21044922)
+
+[node name="Pared_con_ventana2" type="CSGCombiner3D" parent="." unique_id=246916823]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.845294, 0, 0)
+
+[node name="Pared_Base" type="CSGBox3D" parent="Pared_con_ventana2" unique_id=1234173834]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.7632766, 1.358231, 1.2923259)
+material_override = ExtResource("1_1ov23")
+size = Vector3(10.630703, 3, 0.2)
+material = ExtResource("1_1ov23")
+
+[node name="Corte_Ventana" type="CSGBox3D" parent="Pared_con_ventana2" unique_id=225211469]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.767259, 1.6454101, -2.154119)
+operation = 2
+size = Vector3(1.207257, 1.0765625, 0.21044922)
+
+[node name="Corte_Ventana3" type="CSGBox3D" parent="Pared_con_ventana2" unique_id=1320461252]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.767259, 1.6454101, 0.937737)
+operation = 2
+size = Vector3(1.207257, 1.0765625, 0.21044922)
+
+[node name="Pared_Base" type="CSGBox3D" parent="." unique_id=2119847980]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.7632766, 1.358231, 1.3226775)
+material_override = ExtResource("1_1ov23")
+size = Vector3(10.57, 3, 0.2)
+material = ExtResource("1_1ov23")

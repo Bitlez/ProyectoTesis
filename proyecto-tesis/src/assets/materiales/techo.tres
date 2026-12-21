@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dk5sahwjapigs"]
+
+[ext_resource type="Texture2D" uid="uid://ktbltyj1fw3f" path="res://src/assets/texturas ( de paredes )/techo/Fabric081C_1K-JPG_AmbientOcclusion.jpg" id="1_rffei"]
+[ext_resource type="Texture2D" uid="uid://p34jmwybingt" path="res://src/assets/texturas ( de paredes )/techo/Fabric081C_1K-JPG_Roughness.jpg" id="2_l63n0"]
+[ext_resource type="Texture2D" uid="uid://dgl0piu8c71cq" path="res://src/assets/texturas ( de paredes )/techo/Fabric081C_1K-JPG_Color.jpg" id="3_oftoy"]
+
+[resource]
+albedo_texture = ExtResource("1_rffei")
+roughness_texture = ExtResource("3_oftoy")
+normal_enabled = true
+normal_texture = ExtResource("2_l63n0")
