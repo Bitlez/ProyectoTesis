@@ -1,0 +1,23 @@
+newmtl Madera_Tablero
+Ka 0.4196 0.3647 0.2941
+Kd 0.4196 0.3647 0.2941
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Madera_Tablero.png
+
+newmtl Mapa_Textura
+Ka 0.7608 0.7725 0.7098
+Kd 0.7608 0.7725 0.7098
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Mapa_Argentina.png
+
+newmtl Papel_Marfil
+Ka 0.8275 0.8078 0.7373
+Kd 0.8275 0.8078 0.7373
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Papel_Marfil.png

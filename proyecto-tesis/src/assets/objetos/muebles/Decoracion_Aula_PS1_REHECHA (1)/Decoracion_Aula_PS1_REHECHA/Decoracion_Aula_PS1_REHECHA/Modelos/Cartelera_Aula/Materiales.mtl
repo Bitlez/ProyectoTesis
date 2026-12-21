@@ -1,0 +1,54 @@
+newmtl Aviso_Horarios
+Ka 0.7647 0.7569 0.7020
+Kd 0.7647 0.7569 0.7020
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Aviso_Horarios.png
+
+newmtl Aviso_Recordatorio
+Ka 0.7804 0.7529 0.6784
+Kd 0.7804 0.7529 0.6784
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Aviso_Recordatorio.png
+
+newmtl Aviso_Simulacro
+Ka 0.7608 0.7569 0.6902
+Kd 0.7608 0.7569 0.6902
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Aviso_Simulacro.png
+
+newmtl Corcho
+Ka 0.4706 0.3333 0.2314
+Kd 0.4706 0.3333 0.2314
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Corcho.png
+
+newmtl Madera_Tablero
+Ka 0.4196 0.3647 0.2941
+Kd 0.4196 0.3647 0.2941
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Madera_Tablero.png
+
+newmtl Ocre
+Ka 0.7451 0.7451 0.7059
+Kd 0.7451 0.7451 0.7059
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+
+newmtl Papel_Marfil
+Ka 0.8275 0.8078 0.7373
+Kd 0.8275 0.8078 0.7373
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Papel_Marfil.png

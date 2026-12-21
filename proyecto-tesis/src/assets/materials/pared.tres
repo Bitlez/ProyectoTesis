@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cs0lr0idmu7nq"]
+
+[ext_resource type="Texture2D" uid="uid://wckgbm4uvucb" path="res://src/assets/texturas ( de paredes )/pared/Plaster002_1K-JPG_Color.jpg" id="1_ammsk"]
+[ext_resource type="Texture2D" uid="uid://fn81481tuxjf" path="res://src/assets/texturas ( de paredes )/pared/Plaster002_1K-JPG_NormalDX.jpg" id="2_tnkti"]
+
+[resource]
+albedo_color = Color(0.8431875, 0.8431823, 0.84318364, 1)
+albedo_texture = ExtResource("1_ammsk")
+roughness = 0.07
+roughness_texture = ExtResource("1_ammsk")
+normal_enabled = true
+normal_scale = -1.71
+normal_texture = ExtResource("2_tnkti")

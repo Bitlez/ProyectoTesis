@@ -1,0 +1,7 @@
+newmtl Bandera_Textura
+Ka 0.6157 0.7412 0.8392
+Kd 0.6157 0.7412 0.8392
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Bandera_Argentina.png
