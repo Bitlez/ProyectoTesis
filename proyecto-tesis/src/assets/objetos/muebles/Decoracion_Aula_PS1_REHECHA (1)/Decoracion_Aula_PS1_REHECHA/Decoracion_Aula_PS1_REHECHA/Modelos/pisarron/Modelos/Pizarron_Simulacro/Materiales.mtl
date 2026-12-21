@@ -1,0 +1,28 @@
+newmtl Madera_Oscura
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.04 0.04 0.04
+Ns 12.0
+d 1.0
+
+newmtl Madera_Tablero
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.04 0.04 0.04
+Ns 12.0
+d 1.0
+
+newmtl Metal_Grafito
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.04 0.04 0.04
+Ns 12.0
+d 1.0
+
+newmtl Pizarron_Texto
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.04 0.04 0.04
+Ns 12.0
+d 1.0
+map_Kd ../../Texturas/Pizarron_Simulacro.png

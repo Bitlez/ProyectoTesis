@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://crfkgarnxd2h5"
+path="res://.godot/imported/Pizarron_Simulacro.obj-4cc4be534977fd1f84e8bd713426d170.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Pizarron_Simulacro.obj-4cc4be534977fd1f84e8bd713426d170.mesh"]
+
+source_file="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/pisarron/Modelos/Pizarron_Simulacro/Pizarron_Simulacro.obj"
+dest_files=["res://.godot/imported/Pizarron_Simulacro.obj-4cc4be534977fd1f84e8bd713426d170.mesh", "res://.godot/imported/Pizarron_Simulacro.obj-4cc4be534977fd1f84e8bd713426d170.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

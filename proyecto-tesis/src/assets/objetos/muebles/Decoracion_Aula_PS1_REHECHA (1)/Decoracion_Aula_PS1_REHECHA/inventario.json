@@ -1,0 +1,212 @@
+{
+  "version": "2.0",
+  "style": "PS1 low-poly, muted cool school palette",
+  "models": [
+    {
+      "name": "Pizarron_Simulacro",
+      "description": "Pizarrón escolar mural con explicación manuscrita en tiza: por qué es importante un simulacro, cómo prepararse y normas de evacuación. Superficie con texto legible en ambas caras.",
+      "dimensions_m": [
+        2.98,
+        1.49,
+        0.2
+      ],
+      "placement": "Pared principal, a altura visible desde los pupitres.",
+      "parts": 13,
+      "materials": [
+        "BlancoTiza",
+        "Celeste",
+        "Madera_Oscura",
+        "Madera_Tablero",
+        "Metal_Grafito",
+        "Pizarron_Texto"
+      ],
+      "formats": [
+        "GLB",
+        "OBJ/MTL"
+      ]
+    },
+    {
+      "name": "Cartelera_Aula",
+      "description": "Cartelera de corcho enmarcada con avisos impresos y chinchetas: simulacro, horarios y recordatorios.",
+      "dimensions_m": [
+        1.34,
+        0.9,
+        0.12
+      ],
+      "placement": "Pared libre, sin tapar ventanas.",
+      "parts": 14,
+      "materials": [
+        "Aviso_Horarios",
+        "Aviso_Recordatorio",
+        "Aviso_Simulacro",
+        "Corcho",
+        "Madera_Tablero",
+        "Ocre",
+        "Papel_Marfil"
+      ],
+      "formats": [
+        "GLB",
+        "OBJ/MTL"
+      ]
+    },
+    {
+      "name": "Bandera_Argentina_Mural",
+      "description": "Bandera argentina sola, únicamente tela plana de doble cara, con tres franjas celeste-blanco-celeste y Sol de Mayo centrado. Sin mástil, soportes ni accesorios.",
+      "dimensions_m": [
+        1.1,
+        0.71,
+        0.012
+      ],
+      "placement": "Pegar directamente a la pared junto al pizarrón.",
+      "parts": 2,
+      "materials": [
+        "Bandera_Textura"
+      ],
+      "formats": [
+        "GLB",
+        "OBJ/MTL"
+      ]
+    },
+    {
+      "name": "Reloj_Pared",
+      "description": "Reloj escolar analógico con números del 1 al 12, 60 marcas de minutos y agujas geométricas que indican las 14:00.",
+      "dimensions_m": [
+        0.49,
+        0.49,
+        0.16
+      ],
+      "placement": "Pared lateral, alto y visible desde todos los pupitres.",
+      "parts": 8,
+      "materials": [
+        "Grafito",
+        "Madera_Oscura",
+        "Metal_Grafito",
+        "Metal_VerdeAzulado",
+        "Ocre",
+        "Reloj_Textura"
+      ],
+      "formats": [
+        "GLB",
+        "OBJ/MTL"
+      ]
+    },
+    {
+      "name": "Mapa_Argentina_Mural",
+      "description": "Mapa escolar mural con contorno geográfico real de Argentina y marcador de Buenos Aires, basado en polígono Natural Earth.",
+      "dimensions_m": [
+        0.86,
+        1.1,
+        0.09
+      ],
+      "placement": "Pared lateral, junto a la cartelera.",
+      "parts": 6,
+      "materials": [
+        "Madera_Tablero",
+        "Mapa_Textura",
+        "Papel_Marfil"
+      ],
+      "formats": [
+        "GLB",
+        "OBJ/MTL"
+      ]
+    },
+    {
+      "name": "Papelera_Aula",
+      "description": "Papelera escolar de metal verde azulado, con boca abierta, borde reforzado, nervaduras y papeles arrugados dentro.",
+      "dimensions_m": [
+        0.36,
+        0.36,
+        0.36
+      ],
+      "placement": "Cerca de la puerta, fuera del recorrido.",
+      "parts": 17,
+      "materials": [
+        "Marfil",
+        "Metal_Grafito",
+        "Metal_VerdeAzulado"
+      ],
+      "formats": [
+        "GLB",
+        "OBJ/MTL"
+      ]
+    },
+    {
+      "name": "Pila_Libros_Escritorio",
+      "description": "Pila compacta de tres libros cerrados: Matemática, Física y cuaderno verde. Cada bloque de páginas está encerrado por tapas en contacto y los libros se apoyan uno sobre otro sin huecos.",
+      "dimensions_m": [
+        0.42,
+        0.2,
+        0.3
+      ],
+      "placement": "Sobre el escritorio del profesor, en una esquina.",
+      "parts": 24,
+      "materials": [
+        "Cubierta_Azul",
+        "Cubierta_Bordo",
+        "Cubierta_Verde",
+        "Lomo_Cuaderno",
+        "Lomo_Fisica",
+        "Lomo_Matematica",
+        "Marfil",
+        "Paginas",
+        "Tapa_Cuaderno_Superior",
+        "Tapa_Fisica_Superior",
+        "Tapa_Matematica_Superior"
+      ],
+      "formats": [
+        "GLB",
+        "OBJ/MTL"
+      ]
+    },
+    {
+      "name": "Portalapices_Escritorio",
+      "description": "Portalápices de metal verde azulado con cinco lápices hexagonales afilados, gomas, goma de borrar y sacapuntas.",
+      "dimensions_m": [
+        0.22,
+        0.34,
+        0.2
+      ],
+      "placement": "Sobre el escritorio del profesor, al lado de los libros.",
+      "parts": 26,
+      "materials": [
+        "Celeste",
+        "Grafito",
+        "Marfil",
+        "Metal_Grafito",
+        "Metal_VerdeAzulado",
+        "Ocre",
+        "Papel_Marfil",
+        "Tierra",
+        "Verde_Oliva"
+      ],
+      "formats": [
+        "GLB",
+        "OBJ/MTL"
+      ]
+    },
+    {
+      "name": "Maceta_Aula",
+      "description": "Maceta escolar baja con borde metálico, tierra y hojas low-poly de diferentes alturas.",
+      "dimensions_m": [
+        0.29,
+        0.64,
+        0.29
+      ],
+      "placement": "Junto a una ventana, sin bloquear la luz.",
+      "parts": 14,
+      "materials": [
+        "Madera_Oscura",
+        "Metal_Grafito",
+        "Tierra",
+        "Verde",
+        "Verde_Oliva"
+      ],
+      "formats": [
+        "GLB",
+        "OBJ/MTL"
+      ]
+    }
+  ],
+  "map_data": "Argentina outline from Natural Earth; Islas Malvinas shown with a linked enlarged outline inset based on the GinkgoMaps outline map, CC BY 3.0; no province divisions",
+  "notes": "All GLB files embed their materials/textures. OBJ/MTL alternatives reference the shared Texturas folder."
+}

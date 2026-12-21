@@ -1,0 +1,45 @@
+newmtl BlancoTiza
+Ka 0.7451 0.7451 0.7059
+Kd 0.7451 0.7451 0.7059
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+
+newmtl Celeste
+Ka 0.7451 0.7451 0.7059
+Kd 0.7451 0.7451 0.7059
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+
+newmtl Madera_Oscura
+Ka 0.2863 0.2510 0.2078
+Kd 0.2863 0.2510 0.2078
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Madera_Oscura.png
+
+newmtl Madera_Tablero
+Ka 0.4196 0.3647 0.2941
+Kd 0.4196 0.3647 0.2941
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Madera_Tablero.png
+
+newmtl Metal_Grafito
+Ka 0.1922 0.2314 0.2353
+Kd 0.1922 0.2314 0.2353
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Metal_Grafito.png
+
+newmtl Pizarron_Texto
+Ka 0.1647 0.2549 0.2235
+Kd 0.1647 0.2549 0.2235
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+map_Kd ../../Texturas/Pizarron_Simulacro.png

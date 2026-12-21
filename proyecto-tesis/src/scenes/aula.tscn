@@ -1,13 +1,22 @@
 [gd_scene format=3 uid="uid://c06f3drjf3gd3"]
 
-[ext_resource type="Material" uid="uid://cs0lr0idmu7nq" path="res://src/assets/materiales/pared.tres" id="1_1ov23"]
+[ext_resource type="Material" uid="uid://cs0lr0idmu7nq" path="res://src/assets/materials/pared.tres" id="1_1ov23"]
 [ext_resource type="PackedScene" uid="uid://c0tqgect65hy7" path="res://src/assets/objetos/muebles/Kit_Mobiliario_PS1_OBJ/Mobiliario3D/Pupitre/Pupitre_Alumno.glb" id="1_khr4u"]
 [ext_resource type="PackedScene" uid="uid://b1v41sjm6qmxd" path="res://src/assets/objetos/muebles/Kit_Mobiliario_PS1_OBJ/Mobiliario3D/Silla/Silla_Alumno.glb" id="2_6cy64"]
-[ext_resource type="Material" uid="uid://jji4vp532rgn" path="res://src/assets/materiales/piso.tres" id="2_b2bxp"]
+[ext_resource type="Material" uid="uid://jji4vp532rgn" path="res://src/assets/materials/piso.tres" id="2_b2bxp"]
 [ext_resource type="Texture2D" uid="uid://wckgbm4uvucb" path="res://src/assets/texturas ( de paredes )/pared/Plaster002_1K-JPG_Color.jpg" id="2_yrfsn"]
 [ext_resource type="PackedScene" uid="uid://l7o2s4qsm2bk" path="res://src/assets/objetos/muebles/Kit_Mobiliario_PS1_OBJ/Mobiliario3D/Banco_Profesor_PS1/Banco_Profesor.glb" id="3_btpbr"]
 [ext_resource type="Texture2D" uid="uid://fn81481tuxjf" path="res://src/assets/texturas ( de paredes )/pared/Plaster002_1K-JPG_NormalDX.jpg" id="3_hh3xf"]
-[ext_resource type="Material" uid="uid://dk5sahwjapigs" path="res://src/assets/materiales/techo.tres" id="3_yrfsn"]
+[ext_resource type="Material" uid="uid://dk5sahwjapigs" path="res://src/assets/materials/techo.tres" id="3_yrfsn"]
+[ext_resource type="PackedScene" uid="uid://bpd30qwwl83j1" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Modelos/Pila_Libros_Escritorio/Pila_Libros_Escritorio.glb" id="9_5kqc3"]
+[ext_resource type="PackedScene" uid="uid://bontw03ccsylw" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Modelos/Portalapices_Escritorio/Portalapices_Escritorio.glb" id="11_hreja"]
+[ext_resource type="PackedScene" uid="uid://lebhkf6exgqb" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/Mapa_Argentina_Mural/Mapa_Argentina_Mural.glb" id="12_5kqc3"]
+[ext_resource type="PackedScene" uid="uid://dygrk33ougeri" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Modelos/Reloj_Pared/Reloj_Pared.glb" id="12_gjuyd"]
+[ext_resource type="PackedScene" uid="uid://dgicchlqio358" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Modelos/Bandera_Argentina_Mural/Bandera_Argentina_Mural.glb" id="13_fx7kb"]
+[ext_resource type="PackedScene" uid="uid://g4wp8mk7m04" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/pisarron/Modelos/Pizarron_Simulacro/Pizarron_Simulacro.glb" id="13_htox1"]
+[ext_resource type="PackedScene" uid="uid://cg21wpfrnt1rk" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/Cartelera_Aula/Cartelera_Aula.glb" id="14_hreja"]
+[ext_resource type="PackedScene" uid="uid://bjmy511mw4cje" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/Ventana_Aula_PS1/Ventana_Aula_PS1.glb" id="16_gjuyd"]
+[ext_resource type="PackedScene" uid="uid://bm4ksx0ba7fml" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Modelos/Papelera_Aula/Papelera_Aula.glb" id="17_pqyjn"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_rxoo7"]
 size = Vector3(9.936401, 3, 0.2)
@@ -56,7 +65,7 @@ material_override = ExtResource("1_1ov23")
 mesh = SubResource("BoxMesh_dhv8n")
 
 [node name="Pared_Derecha" type="MeshInstance3D" parent="." unique_id=717562566]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09798634, 1.473222, 6.5542364)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1051203, 1.4732221, 6.5556154)
 material_override = ExtResource("1_1ov23")
 mesh = SubResource("BoxMesh_6cy64")
 
@@ -148,7 +157,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031969666, 0, -0.608783)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.684767, 0, 2.745815)
 
 [node name="Silla_Alumno" parent="muebles/Pupitre_Alumno13" unique_id=999659772 instance=ExtResource("2_6cy64")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.105529904, 0, -0.608783)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004161477, 0, -0.608783)
 
 [node name="Pupitre_Alumno14" parent="muebles" unique_id=83732475 instance=ExtResource("1_khr4u")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.684767, 0, -0.42397064)
@@ -169,33 +178,70 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.684767, 0, 1.1642725)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031969666, 0, -0.608783)
 
 [node name="Banco_Profesor" parent="muebles" unique_id=1213201735 instance=ExtResource("3_btpbr")]
-transform = Transform3D(0.99648416, 0, 0.0837814, 0, 1, 0, -0.0837814, 0, 0.99648416, 0.19246554, 0.09553981, 5.050743)
+transform = Transform3D(1.3007139, 0, 0.08593198, 0, 1, 0, -0.10936012, 0, 1.0220629, 0.33715618, 0.09553981, 5.050743)
 
 [node name="Silla_Alumno" parent="muebles" unique_id=695337477 instance=ExtResource("2_6cy64")]
-transform = Transform3D(-0.9967396, 0, -0.0806854, 0, 1, 0, 0.0806854, 0, -0.9967396, 0.2943647, 0, 5.623377)
+transform = Transform3D(-0.9999029, 0, 0.01393351, 0, 1, 0, -0.01393351, 0, -0.9999029, 0.2943647, 0, 5.623377)
+
+[node name="Pila_Libros_Escritorio" parent="muebles" unique_id=810350754 instance=ExtResource("9_5kqc3")]
+transform = Transform3D(-0.99865717, 0, 0.051806524, 0, 1, 0, -0.051806524, 0, -0.99865717, -0.4244318, 0.8595642, 4.9304814)
+
+[node name="Bandera_Argentina_Mural" parent="muebles" unique_id=1424838846 instance=ExtResource("13_fx7kb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9835808, 2.4610128, 6.4587193)
+
+[node name="Papelera_Aula" parent="muebles" unique_id=1597261830 instance=ExtResource("17_pqyjn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1210535, -0.0014657974, 6.2464356)
+
+[node name="Mapa_Argentina_Mural2" parent="muebles" unique_id=1140198997 instance=ExtResource("12_5kqc3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4.5833306, 1.5996361, 5.629812)
+
+[node name="Pizarron_Simulacro" parent="muebles" unique_id=527744813 instance=ExtResource("13_htox1")]
+transform = Transform3D(-1.2319748, 0, -8.742278e-08, 0, 1, 0, 1.0770266e-07, 0, -1, 0.15921599, 1.5990438, 6.425419)
+
+[node name="Cartelera_Aula2" parent="muebles" unique_id=1408577667 instance=ExtResource("14_hreja")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3.4080095, 1.407144, 6.3949466)
+
+[node name="Portalapices_Escritorio" parent="muebles" unique_id=53589441 instance=ExtResource("11_hreja")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1574078, 0.8541187, 4.814877)
+
+[node name="Ventana_Aula_PS12" parent="muebles" unique_id=230504477 instance=ExtResource("16_gjuyd")]
+transform = Transform3D(0.009842001, 0, 0.9999516, 0, 1, 0, -0.9999516, 0, 0.009842001, 4.7121096, 1.6709002, 3.2418137)
+
+[node name="Ventana_Aula_PS13" parent="muebles" unique_id=437917546 instance=ExtResource("16_gjuyd")]
+transform = Transform3D(0.009842001, 0, 0.9999516, 0, 1, 0, -0.9999516, 0, 0.009842001, 4.7121096, 1.6709002, -0.14970624)
+
+[node name="Reloj_Pared" parent="muebles" unique_id=975141073 instance=ExtResource("12_gjuyd")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.2525425, 2.5975347, 6.4490676)
 
 [node name="Pared_con_ventana" type="CSGCombiner3D" parent="." unique_id=1176662410]
 
 [node name="Pared_Base" type="CSGBox3D" parent="Pared_con_ventana" unique_id=465356527]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.7632766, 1.358231, 1.3226775)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.7626753, 1.3605374, 1.3204283)
 material_override = ExtResource("1_1ov23")
 size = Vector3(10.57, 3, 0.2)
 material = ExtResource("1_1ov23")
 
-[node name="Corte_Ventana" type="CSGBox3D" parent="Pared_con_ventana" unique_id=1026099265]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.767259, 1.6454101, -2.154119)
-operation = 2
-size = Vector3(1.207257, 1.0765625, 0.21044922)
-
 [node name="Corte_Ventana2" type="CSGBox3D" parent="Pared_con_ventana" unique_id=1863036487]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.767259, 1.6454101, 3.7436228)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.767259, 1.6687987, 3.2429962)
 operation = 2
-size = Vector3(1.207257, 1.0765625, 0.21044922)
+size = Vector3(2.3186011, 1.1504883, 0.21044922)
+
+[node name="Corte_Ventana4" type="CSGBox3D" parent="Pared_con_ventana" unique_id=1158938127]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.767259, 1.6687987, 3.2429962)
+operation = 2
+size = Vector3(2.3186011, 1.1504883, 0.21044922)
 
 [node name="Corte_Ventana3" type="CSGBox3D" parent="Pared_con_ventana" unique_id=672544006]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.767259, 1.6454101, 0.937737)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.7668414, 1.6593401, -0.1808157)
 operation = 2
-size = Vector3(1.207257, 1.0765625, 0.21044922)
+size = Vector3(2.2890296, 1.172522, 0.21044922)
+
+[node name="Pared_Base2" type="CSGBox3D" parent="Pared_con_ventana" unique_id=2119847980]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.7632766, 1.358231, 1.3226775)
+visible = false
+material_override = ExtResource("1_1ov23")
+size = Vector3(10.57, 3, 0.2)
+material = ExtResource("1_1ov23")
 
 [node name="Pared_con_ventana2" type="CSGCombiner3D" parent="." unique_id=246916823]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.845294, 0, 0)
@@ -204,20 +250,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.845294, 0, 0)
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.7632766, 1.358231, 1.2923259)
 material_override = ExtResource("1_1ov23")
 size = Vector3(10.630703, 3, 0.2)
-material = ExtResource("1_1ov23")
-
-[node name="Corte_Ventana" type="CSGBox3D" parent="Pared_con_ventana2" unique_id=225211469]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.767259, 1.6454101, -2.154119)
-operation = 2
-size = Vector3(1.207257, 1.0765625, 0.21044922)
-
-[node name="Corte_Ventana3" type="CSGBox3D" parent="Pared_con_ventana2" unique_id=1320461252]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.767259, 1.6454101, 0.937737)
-operation = 2
-size = Vector3(1.207257, 1.0765625, 0.21044922)
-
-[node name="Pared_Base" type="CSGBox3D" parent="." unique_id=2119847980]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.7632766, 1.358231, 1.3226775)
-material_override = ExtResource("1_1ov23")
-size = Vector3(10.57, 3, 0.2)
 material = ExtResource("1_1ov23")

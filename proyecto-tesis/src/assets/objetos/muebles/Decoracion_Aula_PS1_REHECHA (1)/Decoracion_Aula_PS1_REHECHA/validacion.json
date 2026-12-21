@@ -1,0 +1,93 @@
+{
+  "models": [
+    {
+      "name": "Pizarron_Simulacro",
+      "glb_bytes": 728940,
+      "geometries": 13,
+      "vertices": 272,
+      "faces": 136,
+      "textured_geometries": 11,
+      "geometries_without_uv": []
+    },
+    {
+      "name": "Cartelera_Aula",
+      "glb_bytes": 261188,
+      "geometries": 14,
+      "vertices": 426,
+      "faces": 246,
+      "textured_geometries": 11,
+      "geometries_without_uv": []
+    },
+    {
+      "name": "Bandera_Argentina_Mural",
+      "glb_bytes": 12028,
+      "geometries": 2,
+      "vertices": 8,
+      "faces": 4,
+      "textured_geometries": 2,
+      "geometries_without_uv": []
+    },
+    {
+      "name": "Reloj_Pared",
+      "glb_bytes": 159044,
+      "geometries": 8,
+      "vertices": 1235,
+      "faces": 832,
+      "textured_geometries": 5,
+      "geometries_without_uv": []
+    },
+    {
+      "name": "Mapa_Argentina_Mural",
+      "glb_bytes": 184028,
+      "geometries": 6,
+      "vertices": 124,
+      "faces": 62,
+      "textured_geometries": 6,
+      "geometries_without_uv": []
+    },
+    {
+      "name": "Papelera_Aula",
+      "glb_bytes": 64628,
+      "geometries": 17,
+      "vertices": 743,
+      "faces": 800,
+      "textured_geometries": 15,
+      "geometries_without_uv": []
+    },
+    {
+      "name": "Pila_Libros_Escritorio",
+      "glb_bytes": 115236,
+      "geometries": 24,
+      "vertices": 456,
+      "faces": 228,
+      "textured_geometries": 9,
+      "geometries_without_uv": []
+    },
+    {
+      "name": "Portalapices_Escritorio",
+      "glb_bytes": 124100,
+      "geometries": 26,
+      "vertices": 1078,
+      "faces": 676,
+      "textured_geometries": 5,
+      "geometries_without_uv": []
+    },
+    {
+      "name": "Maceta_Aula",
+      "glb_bytes": 93888,
+      "geometries": 14,
+      "vertices": 376,
+      "faces": 312,
+      "textured_geometries": 2,
+      "geometries_without_uv": []
+    }
+  ],
+  "zip_integrity_test": "OK",
+  "zip_files": 65,
+  "zip_bytes": 3944981,
+  "corrections": {
+    "map": "Argentina map now marks Islas Malvinas in geographic position and includes an enlarged inset labelled Gran Malvina and Soledad.",
+    "clock": "Hour hand and minute hand share an exact central pivot; hands indicate 14:00.",
+    "flag": "Flag model contains only front and reverse cloth planes; no pole, brackets, support, or stand."
+  }
+}
