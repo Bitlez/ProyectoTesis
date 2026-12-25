@@ -17,6 +17,7 @@
 [ext_resource type="PackedScene" uid="uid://cg21wpfrnt1rk" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/Cartelera_Aula/Cartelera_Aula.glb" id="14_hreja"]
 [ext_resource type="PackedScene" uid="uid://bjmy511mw4cje" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/Ventana_Aula_PS1/Ventana_Aula_PS1.glb" id="16_gjuyd"]
 [ext_resource type="PackedScene" uid="uid://bm4ksx0ba7fml" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Modelos/Papelera_Aula/Papelera_Aula.glb" id="17_pqyjn"]
+[ext_resource type="PackedScene" uid="uid://c0kpxenoutuj" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/Puerta_Escuela_Tecnica_Madera_PS1_CORREGIDA_SIN_HUECO/Modelos/Puerta_Escuela_Tecnica_Madera_PS1.glb" id="18_htox1"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_rxoo7"]
 size = Vector3(9.936401, 3, 0.2)
@@ -44,6 +45,16 @@ size = Vector3(9.897095, 10.464294, 0.2)
 
 [sub_resource type="BoxMesh" id="BoxMesh_yd4st"]
 size = Vector3(10, 10.672852, 0.2)
+
+[sub_resource type="Environment" id="Environment_htox1"]
+ambient_light_source = 2
+ambient_light_color = Color(0.78431374, 0.8156863, 0.85882354, 1)
+ambient_light_energy = 0.75
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.02
+volumetric_fog_albedo = Color(1, 0.9411765, 0.8627451, 1)
+volumetric_fog_anisotropy = 0.35
+volumetric_fog_length = 32.0
 
 [node name="Aula" type="Node3D" unique_id=1027134334]
 
@@ -213,6 +224,9 @@ transform = Transform3D(0.009842001, 0, 0.9999516, 0, 1, 0, -0.9999516, 0, 0.009
 [node name="Reloj_Pared" parent="muebles" unique_id=975141073 instance=ExtResource("12_gjuyd")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.2525425, 2.5975347, 6.4490676)
 
+[node name="Puerta_Escuela_Tecnica_Madera_PS12" parent="muebles" unique_id=1829832830 instance=ExtResource("18_htox1")]
+transform = Transform3D(-4.3711392e-08, 0, -0.6158352, 0, 1, 0, -1.0000001, 0, 2.6919011e-08, -4.991256, 0, 5.0611787)
+
 [node name="Pared_con_ventana" type="CSGCombiner3D" parent="." unique_id=1176662410]
 
 [node name="Pared_Base" type="CSGBox3D" parent="Pared_con_ventana" unique_id=465356527]
@@ -251,3 +265,20 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.76
 material_override = ExtResource("1_1ov23")
 size = Vector3(10.630703, 3, 0.2)
 material = ExtResource("1_1ov23")
+
+[node name="camara" type="Node3D" parent="." unique_id=964667431]
+
+[node name="CamaraJugador" type="Camera3D" parent="camara" unique_id=2110849634]
+transform = Transform3D(-0.99715096, 0, 0.07543178, 0, 1, 0, -0.07543178, 0, -0.99715096, 0.723821, 1.1938051, 2.1124544)
+current = true
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=182744303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.93061674, 0.76096165)
+light_color = Color(0.78431374, 0.8156863, 0.85882354, 1)
+light_energy = 1.3
+light_volumetric_fog_energy = 2.5
+light_angular_distance = 0.7
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1532516529]
+environment = SubResource("Environment_htox1")
