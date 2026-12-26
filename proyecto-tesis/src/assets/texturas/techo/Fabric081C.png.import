@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://wckgbm4uvucb"
-path.s3tc="res://.godot/imported/Plaster002_1K-JPG_Color.jpg-73f7a0147b3da360df9616b3c4c85af3.s3tc.ctex"
+uid="uid://dn34urdg3k1fg"
+path.s3tc="res://.godot/imported/Fabric081C.png-b6d84961385eda43da700d5bca93ffa4.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://src/assets/texturas ( de paredes )/pared/Plaster002_1K-JPG_Color.jpg"
-dest_files=["res://.godot/imported/Plaster002_1K-JPG_Color.jpg-73f7a0147b3da360df9616b3c4c85af3.s3tc.ctex"]
+source_file="res://src/assets/texturas/techo/Fabric081C.png"
+dest_files=["res://.godot/imported/Fabric081C.png-b6d84961385eda43da700d5bca93ffa4.s3tc.ctex"]
 
 [params]
 

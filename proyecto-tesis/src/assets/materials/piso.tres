@@ -1,8 +1,8 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://jji4vp532rgn"]
 
-[ext_resource type="Texture2D" uid="uid://do7kikejebdca" path="res://src/assets/texturas ( de paredes )/Piso/Tiles141_1K-JPG_Color.jpg" id="1_km8wn"]
-[ext_resource type="Texture2D" uid="uid://b5n4tm2vx3ahg" path="res://src/assets/texturas ( de paredes )/Piso/Tiles141_1K-JPG_NormalDX.jpg" id="2_0jvru"]
-[ext_resource type="Texture2D" uid="uid://c4n1b1b5aclqj" path="res://src/assets/texturas ( de paredes )/Piso/Tiles141_1K-JPG_Roughness.jpg" id="3_3ci4p"]
+[ext_resource type="Texture2D" uid="uid://do7kikejebdca" path="res://src/assets/texturas/Piso/Tiles141_1K-JPG_Color.jpg" id="1_km8wn"]
+[ext_resource type="Texture2D" uid="uid://b5n4tm2vx3ahg" path="res://src/assets/texturas/Piso/Tiles141_1K-JPG_NormalDX.jpg" id="2_0jvru"]
+[ext_resource type="Texture2D" uid="uid://c4n1b1b5aclqj" path="res://src/assets/texturas/Piso/Tiles141_1K-JPG_Roughness.jpg" id="3_3ci4p"]
 
 [resource]
 albedo_texture = ExtResource("1_km8wn")

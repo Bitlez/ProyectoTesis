@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fn81481tuxjf"
-path.s3tc="res://.godot/imported/Plaster002_1K-JPG_NormalDX.jpg-30418a23570c72fd21a8c43a5330b5bc.s3tc.ctex"
+uid="uid://bg4hvux6reevw"
+path.s3tc="res://.godot/imported/Fabric081C_1K-JPG_Displacement.jpg-e6cc96ab6c77b75496187b13fcb32f1f.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://src/assets/texturas ( de paredes )/pared/Plaster002_1K-JPG_NormalDX.jpg"
-dest_files=["res://.godot/imported/Plaster002_1K-JPG_NormalDX.jpg-30418a23570c72fd21a8c43a5330b5bc.s3tc.ctex"]
+source_file="res://src/assets/texturas/techo/Fabric081C_1K-JPG_Displacement.jpg"
+dest_files=["res://.godot/imported/Fabric081C_1K-JPG_Displacement.jpg-e6cc96ab6c77b75496187b13fcb32f1f.s3tc.ctex"]
 
 [params]
 
@@ -23,14 +23,14 @@ compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
-compress/normal_map=1
+compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
 mipmaps/preserve_alpha_test_coverage=false
 mipmaps/alpha_test_threshold=0.5
-roughness/mode=1
-roughness/src_normal="res://src/assets/texturas ( de paredes )/pared/Plaster002_1K-JPG_NormalDX.jpg"
+roughness/mode=7
+roughness/src_normal="res://src/assets/texturas ( de paredes )/techo/Fabric081C_1K-JPG_NormalGL.jpg"
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2

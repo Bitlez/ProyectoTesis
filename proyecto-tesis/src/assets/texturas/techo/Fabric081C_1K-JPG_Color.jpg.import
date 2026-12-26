@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cr2mrsxpuw36o"
-path.s3tc="res://.godot/imported/Tiles141_1K-JPG_NormalGL.jpg-3cb6a7ae7fe0fa234afa4129bce5d27e.s3tc.ctex"
+uid="uid://dgl0piu8c71cq"
+path.s3tc="res://.godot/imported/Fabric081C_1K-JPG_Color.jpg-3461772e4c87f17349522b6e01c1939e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://src/assets/texturas ( de paredes )/Piso/Tiles141_1K-JPG_NormalGL.jpg"
-dest_files=["res://.godot/imported/Tiles141_1K-JPG_NormalGL.jpg-3cb6a7ae7fe0fa234afa4129bce5d27e.s3tc.ctex"]
+source_file="res://src/assets/texturas/techo/Fabric081C_1K-JPG_Color.jpg"
+dest_files=["res://.godot/imported/Fabric081C_1K-JPG_Color.jpg-3461772e4c87f17349522b6e01c1939e.s3tc.ctex"]
 
 [params]
 
@@ -23,14 +23,14 @@ compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
-compress/normal_map=1
+compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
 mipmaps/preserve_alpha_test_coverage=false
 mipmaps/alpha_test_threshold=0.5
-roughness/mode=1
-roughness/src_normal="res://src/assets/texturas ( de paredes )/Tiles141_1K-JPG/Tiles141_1K-JPG_NormalGL.jpg"
+roughness/mode=0
+roughness/src_normal=""
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2

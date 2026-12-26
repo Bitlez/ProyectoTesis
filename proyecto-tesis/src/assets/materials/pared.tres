@@ -1,7 +1,7 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://cs0lr0idmu7nq"]
 
-[ext_resource type="Texture2D" uid="uid://wckgbm4uvucb" path="res://src/assets/texturas ( de paredes )/pared/Plaster002_1K-JPG_Color.jpg" id="1_ammsk"]
-[ext_resource type="Texture2D" uid="uid://fn81481tuxjf" path="res://src/assets/texturas ( de paredes )/pared/Plaster002_1K-JPG_NormalDX.jpg" id="2_tnkti"]
+[ext_resource type="Texture2D" uid="uid://wckgbm4uvucb" path="res://src/assets/texturas/pared/Plaster002_1K-JPG_Color.jpg" id="1_ammsk"]
+[ext_resource type="Texture2D" uid="uid://fn81481tuxjf" path="res://src/assets/texturas/pared/Plaster002_1K-JPG_NormalDX.jpg" id="2_tnkti"]
 
 [resource]
 albedo_color = Color(0.8431875, 0.8431823, 0.84318364, 1)

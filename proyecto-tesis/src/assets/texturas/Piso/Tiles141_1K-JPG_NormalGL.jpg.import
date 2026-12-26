@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://jyje48wwtaq1"
-path.s3tc="res://.godot/imported/Plaster002_1K-JPG_NormalGL.jpg-ff4b90423c2863ea9939aa275c5c46bd.s3tc.ctex"
+uid="uid://cr2mrsxpuw36o"
+path.s3tc="res://.godot/imported/Tiles141_1K-JPG_NormalGL.jpg-361b14b0871f6ccf1a56920b34343e66.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://src/assets/texturas ( de paredes )/pared/Plaster002_1K-JPG_NormalGL.jpg"
-dest_files=["res://.godot/imported/Plaster002_1K-JPG_NormalGL.jpg-ff4b90423c2863ea9939aa275c5c46bd.s3tc.ctex"]
+source_file="res://src/assets/texturas/Piso/Tiles141_1K-JPG_NormalGL.jpg"
+dest_files=["res://.godot/imported/Tiles141_1K-JPG_NormalGL.jpg-361b14b0871f6ccf1a56920b34343e66.s3tc.ctex"]
 
 [params]
 
@@ -30,7 +30,7 @@ mipmaps/limit=-1
 mipmaps/preserve_alpha_test_coverage=false
 mipmaps/alpha_test_threshold=0.5
 roughness/mode=1
-roughness/src_normal="res://src/assets/texturas ( de paredes )/Plaster002_1K-JPG/Plaster002_1K-JPG_NormalGL.jpg"
+roughness/src_normal="res://src/assets/texturas ( de paredes )/Tiles141_1K-JPG/Tiles141_1K-JPG_NormalGL.jpg"
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2
