@@ -18,6 +18,11 @@
 [ext_resource type="PackedScene" uid="uid://bjmy511mw4cje" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/Ventana_Aula_PS1/Ventana_Aula_PS1.glb" id="16_gjuyd"]
 [ext_resource type="PackedScene" uid="uid://bm4ksx0ba7fml" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Modelos/Papelera_Aula/Papelera_Aula.glb" id="17_pqyjn"]
 [ext_resource type="PackedScene" uid="uid://c0kpxenoutuj" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/Puerta_Escuela_Tecnica_Madera_PS1_CORREGIDA_SIN_HUECO/Modelos/Puerta_Escuela_Tecnica_Madera_PS1.glb" id="18_htox1"]
+[ext_resource type="PackedScene" uid="uid://2v3oiim6vlj6" path="res://src/assets/objetos/muebles/decoracion_pupitre_objetos_separados_v8 (1)/decoracion_pupitre_v8/modelos/05_liquid_paper_corrector_en_barra.glb" id="19_2fw7r"]
+[ext_resource type="PackedScene" uid="uid://bnjlm7dn07qwd" path="res://src/assets/objetos/muebles/decoracion_pupitre_objetos_separados_v8 (1)/decoracion_pupitre_v8/modelos/04_lapicera_azul.glb" id="20_part6"]
+[ext_resource type="PackedScene" uid="uid://dj84jd1je3xry" path="res://src/assets/objetos/muebles/decoracion_pupitre_objetos_separados_v8 (1)/decoracion_pupitre_v8/modelos/03_lapiz_grafito.glb" id="21_pqyjn"]
+[ext_resource type="PackedScene" uid="uid://dc6ujepdyw267" path="res://src/assets/objetos/muebles/decoracion_pupitre_objetos_separados_v8 (1)/decoracion_pupitre_v8/modelos/02_cartuchera_azul_marino.glb" id="22_kb7av"]
+[ext_resource type="PackedScene" uid="uid://bkk2h0k4nmf2s" path="res://src/assets/objetos/muebles/decoracion_pupitre_objetos_separados_v8 (1)/decoracion_pupitre_v8/modelos/01_carpeta_anillada_abierta.glb" id="23_lfo76"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_htox1"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -176,7 +181,7 @@ transform = Transform3D(0.054536052, 0, 0.9985118, 0, 1, 0, -0.9985118, 0, 0.054
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031969666, 0, -0.608783)
 
 [node name="Pupitre_Alumno13" parent="muebles" unique_id=1061083661 instance=ExtResource("1_khr4u")]
-transform = Transform3D(0.054536052, 0, 0.9985118, 0, 1, 0, -0.9985118, 0, 0.054536052, 1.0406145, 0, 2.1863117)
+transform = Transform3D(0.054536052, 0, 0.9985118, 0, 1, 0, -0.9985118, 0, 0.054536052, 1.0406145, 0.06554198, 2.1863117)
 
 [node name="Silla_Alumno" parent="muebles/Pupitre_Alumno13" unique_id=999659772 instance=ExtResource("2_6cy64")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004161477, 0, -0.608783)
@@ -282,3 +287,18 @@ material = ExtResource("1_1ov23")
 [node name="CamaraJugador" type="Camera3D" parent="camara" unique_id=2110849634]
 transform = Transform3D(-0.1297002, 0, -0.99155325, 0, 1, 0, 0.99155325, 0, -0.1297002, 0.38907966, 1.2220305, 2.1127748)
 current = true
+
+[node name="05_liquid_paper_corrector_en_barra" parent="." unique_id=148165398 instance=ExtResource("19_2fw7r")]
+transform = Transform3D(0.99966705, 0, 0.025803626, 0, 1, 0, -0.025803626, 0, 0.99966705, 0.7396903, 0.9623697, 2.4051661)
+
+[node name="04_lapicera_azul" parent="." unique_id=786487640 instance=ExtResource("20_part6")]
+transform = Transform3D(0.7512763, -0.0034083617, 0.65997905, 0.014391438, 0.99983346, -0.011218783, -0.65983087, 0.017926453, 0.7512003, 0.8166905, 0.9530481, 2.343954)
+
+[node name="03_lapiz_grafito" parent="." unique_id=1784899695 instance=ExtResource("21_pqyjn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.78683996, 0.9669689, 2.2595592)
+
+[node name="02_cartuchera_azul_marino" parent="." unique_id=1788199228 instance=ExtResource("22_kb7av")]
+transform = Transform3D(-0.14537083, 0, -0.98937726, 0, 1, 0, 0.98937726, 0, -0.14537083, 0.76273966, 1.0540625, 2.2902443)
+
+[node name="01_carpeta_anillada_abierta" parent="." unique_id=1000389580 instance=ExtResource("23_lfo76")]
+transform = Transform3D(0.12773705, 0, -0.99180806, 0, 1, 0, 0.99180806, 0, 0.12773705, 0.9728986, 0.9214065, 1.982368)

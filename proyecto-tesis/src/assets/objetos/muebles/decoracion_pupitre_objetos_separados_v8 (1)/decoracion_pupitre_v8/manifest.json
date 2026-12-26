@@ -1,0 +1,29 @@
+{
+  "version": "8.0",
+  "engine": "Godot 4.8",
+  "delivery": "five separate GLB files; no merged kit",
+  "folder_change": "replaced cover texture only; retained geometry, UV mapping, paper page texture and ring geometry",
+  "crests": "two hand-drawn full-colour pencil illustrations: Chacarita Juniors and FC Barcelona; removed decorative doodles",
+  "objects": {
+    "01_carpeta_anillada_abierta.glb": {
+      "bytes": 6053724,
+      "sha256": "5df1dd9f3d1e9031e894ccf33a0ddec5c98e87c2079690f4010c61fb27faeb0a"
+    },
+    "02_cartuchera_azul_marino.glb": {
+      "bytes": 907936,
+      "sha256": "1b08d9b803f94bd30cefa484edec7967a9113532eeca1c886adad67b77be23e2"
+    },
+    "03_lapiz_grafito.glb": {
+      "bytes": 10784,
+      "sha256": "0dff024329f98611251f5b4bbb98cedf8b7cb1bd595af198f86f2a38eabfd38c"
+    },
+    "04_lapicera_azul.glb": {
+      "bytes": 37628,
+      "sha256": "31a0b54eceb0086a44c711f49f6de96879a49ab84bc468c4bdb9765948f0cbf3"
+    },
+    "05_liquid_paper_corrector_en_barra.glb": {
+      "bytes": 46564,
+      "sha256": "f0628b0987d937715bb3f655fe9b1550399bd914eb3ab760789960cd12f73c9d"
+    }
+  }
+}

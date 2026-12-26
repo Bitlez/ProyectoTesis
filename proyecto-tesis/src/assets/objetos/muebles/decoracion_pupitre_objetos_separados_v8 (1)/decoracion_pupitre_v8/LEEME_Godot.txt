@@ -1,0 +1,21 @@
+DECORACION DE PUPITRE - OBJETOS SEPARADOS V8
+Compatibilidad objetivo: Godot 4.8
+
+OBJETOS INDEPENDIENTES (cada uno tiene su propio GLB):
+01_carpeta_anillada_abierta.glb
+  Carpeta amarilla abierta con tapas con grosor, hojas, tres anillos metalicos y hoja de Matematica. La tapa tiene un escudo de Chacarita Juniors y uno de FC Barcelona, ambos a color con acabado de lapices de colores/dibujo a mano. Se quitaron los garabatos decorativos anteriores para que destaquen solamente los dos escudos.
+02_cartuchera_azul_marino.glb
+03_lapiz_grafito.glb
+04_lapicera_azul.glb
+05_liquid_paper_corrector_en_barra.glb
+
+Los cinco objetos se entregan por separado. No hay kit unido ni escena que los mueva juntos.
+
+IMPORTAR EN GODOT:
+1. Descomprimir el ZIP.
+2. Copiar la carpeta decoracion_pupitre_v8 dentro de res://assets/objetos/.
+3. Esperar la importacion.
+4. Arrastrar cada GLB por separado a aula.tscn.
+5. Ajustar posicion/rotacion/escala sobre el pupitre.
+
+La textura nueva de la carpeta esta embebida en el GLB y tambien se entrega como PNG editable. La hoja de matematica, geometria, UVs, materiales restantes y los otros cuatro modelos se conservaron.
