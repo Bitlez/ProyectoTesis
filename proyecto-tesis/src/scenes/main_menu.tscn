@@ -68,3 +68,5 @@ text = "Opciones"
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "Salir"
+
+[connection signal="pressed" from="MenuContainer/PlayButton" to="." method="_on_play_button_pressed"]

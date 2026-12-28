@@ -13,7 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://lebhkf6exgqb" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/Mapa_Argentina_Mural/Mapa_Argentina_Mural.glb" id="12_5kqc3"]
 [ext_resource type="PackedScene" uid="uid://dygrk33ougeri" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Modelos/Reloj_Pared/Reloj_Pared.glb" id="12_gjuyd"]
 [ext_resource type="PackedScene" uid="uid://dgicchlqio358" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Modelos/Bandera_Argentina_Mural/Bandera_Argentina_Mural.glb" id="13_fx7kb"]
-[ext_resource type="PackedScene" uid="uid://g4wp8mk7m04" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/pisarron/Modelos/Pizarron_Simulacro/Pizarron_Simulacro.glb" id="13_htox1"]
+[ext_resource type="PackedScene" uid="uid://brjjdg5wafqy4" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/pisarron/Modelos/Pizarron_Simulacro/Pizarron_Simulacro.glb" id="13_htox1"]
 [ext_resource type="PackedScene" uid="uid://cg21wpfrnt1rk" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/Cartelera_Aula/Cartelera_Aula.glb" id="14_hreja"]
 [ext_resource type="PackedScene" uid="uid://bjmy511mw4cje" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Decoracion_Aula_PS1_REHECHA/Modelos/Ventana_Aula_PS1/Ventana_Aula_PS1.glb" id="16_gjuyd"]
 [ext_resource type="PackedScene" uid="uid://bm4ksx0ba7fml" path="res://src/assets/objetos/muebles/Decoracion_Aula_PS1_REHECHA (1)/Decoracion_Aula_PS1_REHECHA/Modelos/Papelera_Aula/Papelera_Aula.glb" id="17_pqyjn"]
@@ -44,6 +44,11 @@ size = Vector3(9.897095, 10.464294, 0.2)
 
 [sub_resource type="BoxMesh" id="BoxMesh_yd4st"]
 size = Vector3(10, 10.672852, 0.2)
+
+[sub_resource type="Environment" id="Environment_e1f1f"]
+ambient_light_source = 3
+ambient_light_color = Color(0.49249762, 0.39436722, 0.2525194, 1)
+ambient_light_energy = 2.44
 
 [node name="Aula" type="Node3D" unique_id=1027134334]
 
@@ -251,3 +256,9 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.76
 material_override = ExtResource("1_1ov23")
 size = Vector3(10.630703, 3, 0.2)
 material = ExtResource("1_1ov23")
+
+[node name="CamaraDePrueba" type="Camera3D" parent="." unique_id=1970193055]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.74048334, 1.1459236, 2.133201)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=487143046]
+environment = SubResource("Environment_e1f1f")
